@@ -1,0 +1,690 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>林雲貂 Yun-Tiao Lin</title>
+<meta name="description" content="林雲貂（Yun-Tiao Lin），國立清華大學跨院國際博士班學位學程（iPhD）博士候選人。研究法實證、刑事量刑與量刑差異、以機器學習進行量刑預測。">
+<meta name="author" content="林雲貂 Yun-Tiao Lin">
+<meta name="keywords" content="林雲貂, Yun-Tiao Lin, 法實證研究, 量刑, 量刑差異, 加重詐欺, 機器學習, JudgementsCrawler, 清華大學, iPhD">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="林雲貂 Yun-Tiao Lin">
+<meta property="og:description" content="國立清華大學 iPhD 博士候選人，研究法實證與刑事量刑。">
+<meta name="theme-color" content="#660874">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "林雲貂",
+  "alternateName": ["Yun-Tiao Lin", "Judy Lin"],
+  "affiliation": {"@type": "CollegeOrUniversity", "name": "National Tsing Hua University"},
+  "knowsAbout": ["Empirical legal studies", "Criminal sentencing", "Sentencing disparities", "Legal analytics"]
+}
+</script>
+<style>
+:root{
+  --bg:#fffefd;
+  --ink:#25212b;
+  --ink-2:#4e4856;
+  --ink-3:#857d8c;
+  --rule:#e8e1ea;
+  --purple:#660874;      /* 清華紫 RGB(102,8,116) */
+  --purple-deep:#4a0555;
+  --plum:#b8467f;       /* 梅紅（梅花點綴色） */
+  --tint:#f6eff8;
+  --mark:#f0dcf3;
+  --line-soft:#dcc0e2;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#17141b; --ink:#ece7ef; --ink-2:#c4bccb; --ink-3:#978e9e; --rule:#322a38;
+    --purple:#d9a8e2; --purple-deep:#ecd0f1; --plum:#e48fb7; --tint:#211b27; --mark:#4a2d55; --line-soft:#5d4468;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#17141b; --ink:#ece7ef; --ink-2:#c4bccb; --ink-3:#978e9e; --rule:#322a38;
+  --purple:#d9a8e2; --purple-deep:#ecd0f1; --plum:#e48fb7; --tint:#211b27; --mark:#4a2d55; --line-soft:#5d4468;
+  color-scheme:dark;
+}
+
+html[lang="en"] .zh{display:none !important}
+html:not([lang="en"]) .en{display:none !important}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:24px}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font:16px/1.9 "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+  border-top:5px solid var(--purple);
+}
+html[lang="en"] body{font-family:"Source Serif 4",Georgia,"Noto Serif TC",serif;font-size:17px;line-height:1.7}
+a{color:var(--purple);text-decoration:underline;text-decoration-color:var(--line-soft);text-decoration-thickness:1.5px;text-underline-offset:3px}
+a:hover{color:var(--purple-deep);text-decoration-color:currentColor}
+:focus-visible{outline:2px solid var(--plum);outline-offset:2px}
+p{margin:0 0 1em}
+b,strong{font-weight:700}
+mark{background:linear-gradient(transparent 58%,var(--mark) 58%);color:inherit;padding:0 1px}
+.serif{font-family:"Noto Serif TC","Source Serif 4","Songti TC",serif}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ---------- layout ---------- */
+.page{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:300px minmax(0,1fr);gap:0 64px;padding:0 32px}
+.side{position:sticky;top:0;align-self:start;max-height:100vh;overflow:auto;padding:52px 0 40px 14px;margin-left:-14px}
+main{padding:44px 0 72px;max-width:720px}
+
+/* ---------- sidebar ---------- */
+.lang{display:flex;gap:6px;font-size:13.5px;color:var(--ink-3);margin-bottom:28px}
+.lang button{all:unset;cursor:pointer;color:var(--ink-3)}
+.lang button:hover{color:var(--purple)}
+.lang button[aria-current="true"]{color:var(--purple);font-weight:700}
+.lang button:focus-visible{outline:2px solid var(--plum);outline-offset:2px}
+
+.photo{position:relative;width:172px;margin:0 0 30px 0}
+.photo::before{
+  content:"";position:absolute;inset:11px -11px -11px 11px;border:2px solid var(--plum);border-radius:10px;
+  transition:transform .25s ease
+}
+.photo:hover::before{transform:translate(-3px,-3px)}
+.photo img{position:relative;display:block;width:172px;height:172px;object-fit:cover;border-radius:10px;background:var(--tint)}
+
+.name{margin:0;font:700 34px/1.25 "Noto Serif TC","Songti TC",serif;letter-spacing:.06em;color:var(--ink)}
+.ename{font-family:"Source Serif 4",Georgia,serif;font-size:17px;color:var(--ink-2);margin-top:4px;letter-spacing:.01em}
+html[lang="en"] .name{font-family:"Source Serif 4",Georgia,serif;letter-spacing:0;font-size:30px}
+html[lang="en"] .ename{font-family:"Noto Serif TC",serif;letter-spacing:.08em}
+.pos{margin:16px 0 0;font-size:14.5px;line-height:1.7;color:var(--ink-2)}
+.pos div+div{margin-top:6px}
+.fields{margin:18px 0 0;font-size:13.5px;color:var(--ink-3);line-height:1.7}
+.contact{margin:18px 0 0;padding:0;list-style:none;font-size:14.5px;display:flex;flex-wrap:wrap;gap:2px 0}
+.contact li:not(:last-child)::after{content:"·";color:var(--ink-3);margin:0 8px}
+
+.toc{margin-top:32px;border-top:1px solid var(--rule);padding-top:18px}
+.toc ul{list-style:none;margin:0;padding:0}
+.toc a{display:block;padding:3px 0 3px 12px;margin-left:-12px;border-left:2px solid transparent;color:var(--ink-2);text-decoration:none;font-size:14.5px}
+.toc a:hover{color:var(--purple)}
+.toc a.on{color:var(--purple);border-left-color:var(--purple);font-weight:500}
+
+/* ---------- main ---------- */
+main section+section{margin-top:56px}
+h2{
+  display:flex;align-items:center;gap:9px;margin:0 0 18px;
+  font:700 21px/1.4 "Noto Serif TC","Songti TC",serif;color:var(--purple);letter-spacing:.04em
+}
+h2::after{content:"";flex:1;height:1px;background:var(--rule);margin-left:8px}
+h2 svg{width:15px;height:15px;color:var(--plum);flex-shrink:0}
+html[lang="en"] h2{font-family:"Source Serif 4",Georgia,serif;letter-spacing:.01em;font-size:22px}
+h3{margin:28px 0 10px;font:700 16px/1.5 "Noto Sans TC",sans-serif;color:var(--ink)}
+html[lang="en"] h3{font-family:"Source Serif 4",Georgia,serif;font-size:17px}
+
+.bio p{color:var(--ink)}
+.bio p+p{color:var(--ink-2)}
+
+/* news */
+.news{list-style:none;margin:0;padding:0}
+.news li{display:grid;grid-template-columns:76px 1fr;gap:12px;padding:7px 0;border-bottom:1px dashed var(--rule)}
+.news li:last-child{border-bottom:0}
+.news time{color:var(--purple);font-variant-numeric:tabular-nums;font-size:14.5px;padding-top:1px;font-family:"Source Serif 4",Georgia,serif;font-weight:600}
+.news span{font-size:15.5px;color:var(--ink-2)}
+.news .more{display:none}
+.news.open .more{display:grid}
+.linkbtn{all:unset;cursor:pointer;color:var(--purple);font-size:14px;margin-top:10px;display:inline-block;border-bottom:1.5px solid var(--line-soft)}
+.linkbtn:hover{border-bottom-color:currentColor}
+.linkbtn:focus-visible{outline:2px solid var(--plum);outline-offset:2px}
+
+/* publications */
+.pubs{list-style:none;margin:0;padding:0;counter-reset:p}
+.pub{position:relative;padding:0 0 18px 30px;margin-bottom:16px;border-bottom:1px solid var(--rule)}
+.pub:last-child{border-bottom:0;margin-bottom:0}
+.pub::before{
+  counter-increment:p;content:counter(p);position:absolute;left:0;top:3px;
+  font:600 13px/1 "Source Serif 4",Georgia,serif;color:var(--ink-3)
+}
+.cite{font-size:15.5px;color:var(--ink-2);line-height:1.8}
+.cite .t{color:var(--ink);font-weight:500}
+html[lang="en"] .cite .t{font-weight:600}
+.cite b{color:var(--ink)}
+.cite .tr{color:var(--ink-3);font-size:14px}
+.meta{margin-top:6px;font-size:13.5px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 0}
+.meta > *:not(:last-child)::after{content:"·";color:var(--ink-3);margin:0 9px;display:inline-block}
+.meta .tag{color:var(--plum);font-weight:700;letter-spacing:.06em}
+.meta .note{color:var(--ink-3)}
+.meta button{all:unset;cursor:pointer;color:var(--purple)}
+.meta button:hover{text-decoration:underline}
+.meta button:focus-visible{outline:2px solid var(--plum);outline-offset:2px}
+.meta button[aria-expanded="true"]{font-weight:700}
+.abs{margin:10px 0 0;padding:12px 16px;background:var(--tint);border-radius:6px;font-size:14.5px;color:var(--ink-2);line-height:1.8}
+.abs p:last-child{margin:0}
+.abs .src{font-size:12.5px;color:var(--ink-3);margin-top:8px}
+pre.bib{margin:10px 0 0;padding:12px 14px;background:var(--tint);border-radius:6px;font:12.5px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--ink-2);white-space:pre-wrap;word-break:break-word}
+[hidden]{display:none !important}
+
+/* projects & tools */
+.item{margin-bottom:26px}
+.item:last-child{margin-bottom:0}
+.item h3{margin:0 0 2px;font-size:16.5px}
+.item .sub{font-size:13.5px;color:var(--ink-3);margin-bottom:6px;line-height:1.6}
+.item p{font-size:15.5px;color:var(--ink-2);margin-bottom:6px}
+.item .role{font-size:14.5px;color:var(--ink-2)}
+.item .role b{color:var(--ink);font-weight:500}
+.award{display:inline-block;font-size:13px;color:var(--plum);font-weight:700;margin-left:6px;letter-spacing:.02em}
+
+/* awards */
+.awards{list-style:none;margin:0;padding:0}
+.awards li{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:5px 0;font-size:15.5px;color:var(--ink-2)}
+.awards .y{font-family:"Source Serif 4",Georgia,serif;font-weight:600;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.acts{list-style:none;margin:0;padding:0}
+.acts li{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:10px 0;border-bottom:1px dashed var(--rule)}
+.acts li:last-child{border-bottom:0}
+.acts .y{font-family:"Source Serif 4",Georgia,serif;font-weight:600;color:var(--purple);font-variant-numeric:tabular-nums;padding-top:1px}
+.acts .t{font-size:15.5px;font-weight:500;color:var(--ink);line-height:1.7}
+.acts .d{font-size:14.5px;color:var(--ink-2);line-height:1.75;margin-top:2px}
+
+footer{margin-top:64px;padding-top:20px;border-top:1px solid var(--rule);font-size:13.5px;color:var(--ink-3);line-height:1.8}
+footer .plum{width:13px;height:13px;color:var(--plum);vertical-align:-1px;margin-right:4px}
+
+.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,12px);opacity:0;background:var(--ink);color:var(--bg);
+  padding:8px 14px;border-radius:6px;font-size:14px;transition:.2s;pointer-events:none}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- small screens ---------- */
+@media (max-width:900px){
+  .page{display:block;padding:0 16px}
+  .side{position:static;max-height:none;overflow:visible;padding:26px 0 0;margin:0;
+    display:grid;grid-template-columns:104px 1fr;gap:0 22px;align-items:center}
+  .lang{grid-column:1/-1;justify-content:flex-end;margin-bottom:14px}
+  .photo{width:96px;margin:0 0 8px}
+  .photo::before{inset:7px -7px -7px 7px}
+  .photo img{width:96px;height:96px}
+  .name{font-size:27px}
+  html[lang="en"] .name{font-size:24px}
+  .ename{font-size:15px}
+  .pos,.fields,.contact{grid-column:1/-1}
+  .pos{margin-top:18px}
+  .toc{grid-column:1/-1;margin-top:20px;padding:12px 0;border-bottom:1px solid var(--rule)}
+  .toc ul{display:flex;flex-wrap:wrap;gap:4px 18px}
+  .toc a{padding:0;margin:0;border:0}
+  main{padding:30px 0 56px}
+  main section+section{margin-top:46px}
+}
+@media (max-width:480px){
+  .news li{grid-template-columns:1fr;gap:0}
+  .awards li,.acts li{grid-template-columns:52px 1fr}
+  .pub{padding-left:24px}
+}
+
+@media print{
+  body{border-top:0}
+  .lang,.toc,.linkbtn,.meta button,.toast{display:none !important}
+  .page{display:block}
+  .side{position:static;max-height:none}
+  .news .more{display:grid !important}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+
+<!-- 梅花小圖案，於標題與頁尾重複使用 -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="plum" viewBox="-12 -12 24 24">
+    <g fill="currentColor">
+      <circle cy="-5.8" r="4.8"/>
+      <circle cy="-5.8" r="4.8" transform="rotate(72)"/>
+      <circle cy="-5.8" r="4.8" transform="rotate(144)"/>
+      <circle cy="-5.8" r="4.8" transform="rotate(216)"/>
+      <circle cy="-5.8" r="4.8" transform="rotate(288)"/>
+    </g>
+    <circle r="2.6" fill="#fff" opacity=".9"/>
+    <circle r="1.1" fill="currentColor"/>
+  </symbol>
+</svg>
+
+<div class="page">
+
+  <!-- ================= 側欄：個人資料 ================= -->
+  <aside class="side">
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="zh-Hant">中文</button><span aria-hidden="true">/</span><button type="button" data-lang="en">English</button>
+    </div>
+
+    <div class="photo">
+      <!-- 把個人照片命名為 photo.jpg 放在根目錄即會自動顯示；沒有照片時顯示 avatar.svg -->
+      <img src="photo.jpg" alt="林雲貂" width="172" height="172" onerror="this.onerror=null;this.src='avatar.svg'">
+    </div>
+
+    <div>
+      <h1 class="name"><span class="zh">林雲貂</span><span class="en">Yun-Tiao Lin</span></h1>
+      <div class="ename"><span class="zh">Yun-Tiao (Judy) Lin</span><span class="en">林雲貂</span></div>
+    </div>
+
+    <div class="pos">
+      <div><span class="zh">國立清華大學<br>跨院國際博士班學位學程（iPhD）博士候選人</span><span class="en">Ph.D. Candidate, International Intercollegiate Ph.D. Program (iPhD), National Tsing Hua University</span></div>
+      <div><span class="zh">指導教授：連孟琦、王道維</span><span class="en">Advisors: Meng-Chi Lien, Daw-Wei Wang</span></div>
+      <div><span class="zh">AIFR 研究團隊 研究暨行政助理</span><span class="en">Research &amp; Administrative Assistant, AIFR Group</span></div>
+    </div>
+
+    <div class="fields"><span class="zh">法實證研究｜刑事量刑｜法律資料分析｜法律科技</span><span class="en">Empirical legal studies · Criminal sentencing · Legal analytics · Legal tech</span></div>
+
+    <ul class="contact" id="contact">
+      <li><a href="http://www.phys.nthu.edu.tw/~aicmt/members.html" target="_blank" rel="noopener">AIFR</a></li>
+    </ul>
+
+    <nav class="toc" aria-label="目錄">
+      <ul>
+        <li><a href="#about"><span class="zh">簡介</span><span class="en">About</span></a></li>
+        <li><a href="#news"><span class="zh">近況</span><span class="en">News</span></a></li>
+        <li><a href="#publications"><span class="zh">著作</span><span class="en">Publications</span></a></li>
+        <li><a href="#projects"><span class="zh">研究計畫</span><span class="en">Projects</span></a></li>
+        <li><a href="#software"><span class="zh">工具</span><span class="en">Software</span></a></li>
+        <li><a href="#activities"><span class="zh">學術交流與研習</span><span class="en">Conferences &amp; Training</span></a></li>
+        <li><a href="#awards"><span class="zh">獎項與補助</span><span class="en">Awards</span></a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- ================= 主要內容 ================= -->
+  <main>
+
+    <section id="about">
+      <h2><svg aria-hidden="true"><use href="#plum"/></svg><span class="zh">簡介</span><span class="en">About</span></h2>
+      <div class="bio">
+        <p class="zh">林雲貂，國立清華大學跨院國際博士班學位學程（iPhD）博士候選人，指導教授為連孟琦教授與王道維教授。研究領域為<mark>法實證研究與刑事量刑</mark>，以司法院公開之裁判書為主要研究對象，運用統計分析與機器學習方法，探討法院實際之量刑情形、影響刑度之因素，以及案件之間的量刑落差。</p>
+        <p class="en">Yun-Tiao (Judy) Lin is a Ph.D. candidate in the International Intercollegiate Ph.D. Program (iPhD) at National Tsing Hua University, Taiwan, advised by Prof. Meng-Chi Lien and Prof. Daw-Wei Wang. Lin's research lies in <mark>empirical legal studies and criminal sentencing</mark>, using published court judgments from the Judicial Yuan as primary data and applying statistical analysis and machine learning to examine actual sentencing practice, the factors that affect sentence length, and disparities across cases.</p>
+
+        <p class="zh">博士論文以<mark>刑法第 339 條之 4 加重詐欺案件</mark>為研究對象，從法條適用與量刑審酌事項出發進行分層特徵建構，以機器學習建立刑期預測模型，並透過誤差評估與特徵重要性分析，釐清影響裁判結果之主要因素及其重要性，嘗試以可解釋之人工智慧模型回應量刑落差之實務困境。相關研究成果發表於第 25 屆歐洲犯罪學年會（EUROCRIM 2025，希臘雅典）。</p>
+        <p class="en">The dissertation examines <mark>aggravated fraud under Article 339-4 of the Criminal Code</mark>. Starting from statutory provisions and sentencing considerations, it constructs layered features, builds sentence-prediction models with machine learning, and uses error analysis and feature importance to identify the principal factors shaping outcomes, seeking to address sentencing disparities through explainable AI. Findings were presented at the 25th Annual Conference of the European Society of Criminology (EUROCRIM 2025) in Athens.</p>
+
+        <p class="zh">現任國立清華大學物理系王道維教授主持之 AIFR 研究團隊研究暨行政助理，參與司法院量刑資訊系統之 AI 標註與量刑預測研究，負責毒品案件之機器學習量刑預測（XGBoost、DNN）與特徵重要性分析，並參與量刑預測系統之發展；該系統除預測刑度外，亦透過向量距離提供相似案例及可能之非常態判決。另曾參與以自然語言處理預測親權裁判之研究計畫，負責判決書資料處理。已發表之期刊論文以 2018 年至 2020 年間 1,341 件槍砲案件確定判決為樣本，刊登於《政大法學評論》（TSSCI）。</p>
+        <p class="en">Lin is currently a research and administrative assistant in the AIFR Group led by Prof. Daw-Wei Wang (Department of Physics, NTHU), contributing to AI annotation and sentence prediction for the Judicial Yuan's sentencing information system. Lin is responsible for machine-learning sentence prediction (XGBoost, DNN) and feature-importance analysis in drug cases, and contributes to a sentencing prediction system that also retrieves similar cases by vector distance and flags potentially atypical judgments. Lin previously handled judgment data processing in a project applying natural language processing to predict child-custody rulings. A published study based on 1,341 final firearms judgments from 2018–2020 appeared in the <i>Chengchi Law Review</i> (TSSCI).</p>
+
+        <p class="zh">研究取向兼採法學分析與資料科學方法：前者用以掌握個別判決之法條適用與量刑審酌脈絡，後者用以檢驗跨案件之量刑規律，期使機器學習在法律實務中成為可對話、可檢視、可追溯之輔助工具。</p>
+        <p class="en">The research approach combines legal analysis with data-science methods: the former to understand the statutory and sentencing context of individual judgments, the latter to test systematic patterns across cases, so that machine learning can serve legal practice as a tool open to dialogue, review and tracing.</p>
+
+        <p class="zh">除學術研究外，亦致力於開發法律研究工具。所設計之 JudgementsCrawler 裁判書文本擷取工具，使不具程式背景之法律研究者亦能批次取得司法院裁判書全文；並以多年專任助理之行政經驗為基礎，借助 AI 開發單機版 PDF 增能工具。曾與團隊共同開發「Le姊家事商談好夥伴」與法律見解檢索平台，分別獲 AI Junior Award 2024 金獎暨企業實務獎，以及經濟部第二屆 Tech New Stars 科技新秀大賽生成式 AI 組亞軍。2025 年參加中央研究院社會學研究所第七屆「春之鬧」研習營，2026 年參加中央研究院社會科學計量方法研習營（ISSM），並獲林繼文老師紀念獎學金。</p>
+        <p class="en">Beyond research, Lin develops tools for legal research. JudgementsCrawler enables legal researchers without programming experience to batch-retrieve full-text judgments from the Judicial Yuan database, and an offline PDF enhancement tool, developed with AI assistance, draws on years of experience as a full-time research assistant. Lin co-developed "Le-Jie Family Mediation Partner" and a legal-opinion retrieval platform, which received, respectively, the Gold Award and Industry Practice Award at the AI Junior Award 2024 and second place in the Generative AI track of the 2nd Tech New Stars Competition (Ministry of Economic Affairs). Lin attended the 7th Spring Workshop on AI and Society at the Institute of Sociology, Academia Sinica, in 2025, and the Institute for Social Science Methodology (ISSM) at Academia Sinica in 2026 as a recipient of the Jih-wen Lin Memorial Scholarship.</p>
+      </div>
+    </section>
+
+    <section id="news">
+      <h2><svg aria-hidden="true"><use href="#plum"/></svg><span class="zh">近況</span><span class="en">News</span></h2>
+      <ul class="news" id="newsList">
+        <li><time datetime="2026-07">2026.07</time><span><span class="zh">參加中央研究院 2026 社會科學計量方法研習營（ISSM），並獲林繼文老師紀念獎學金。</span><span class="en">Attended the 2026 Institute for Social Science Methodology (ISSM) at Academia Sinica as a recipient of the Jih-wen Lin Memorial Scholarship.</span></span></li>
+        <li><time datetime="2026-06">2026.06</time><span><span class="zh">與連孟琦、王道維合著之〈使用統計分析與機器學習推動法事實研究──以槍砲案件確定判決的量刑為例〉，刊登於《政大法學評論》第 185 期（TSSCI）。</span><span class="en">Article with Meng-Chi Lien and Daw-Wei Wang on statistical and machine-learning analysis of sentencing in final firearms judgments published in <i>Chengchi Law Review</i>, No. 185 (TSSCI).</span></span></li>
+        <li><time datetime="2026-06-01">2026.06</time><span><span class="zh">發布「單機版 PDF 增能工具」，供行政人員於本機處理 PDF 文書，並於 AIFR 研究團隊公開分享。</span><span class="en">Released an offline PDF enhancement tool for processing administrative documents locally; made available through the AIFR Group.</span></span></li>
+        <li><time datetime="2025-11-20">2025.11</time><span><span class="zh">於第 29 屆全國科技法律研討會「AI 時代下的刑事偵查與科技監控」場次，與盧映潔教授共同發表〈AI 於量刑預測之應用：以毒品案件為例〉。</span><span class="en">Presented "Application of Artificial Intelligence in Sentencing Prediction: An Analysis Based on Drug-Related Cases" with Prof. Ying-Chieh Lu at the 29th International Conference on Technology Law, Taipei.</span></span></li>
+        <li><time datetime="2025-09">2025.09</time><span><span class="zh">於第 25 屆歐洲犯罪學年會（EUROCRIM 2025，希臘雅典）發表博士論文研究，以統計分析與機器學習探討加重詐欺案件之量刑差異；出席經費獲國科會補助。</span><span class="en">Presented dissertation research on sentencing disparities in aggravated fraud cases, using statistical and machine-learning approaches, at the 25th Annual Conference of the European Society of Criminology (EUROCRIM 2025), Athens. Attendance funded by an NSTC travel grant.</span></span></li>
+        <li class="more"><time datetime="2025-05">2025.05</time><span><span class="zh">合著之〈生成式人工智慧於親權事件調解之應用──Le姐家事商談好夥伴的設計理念與實務功能說明〉，刊登於《當代法律》第 41 期。</span><span class="en">Co-authored article on generative AI in child-custody mediation published in <i>Contemporary Law Journal</i>, No. 41.</span></span></li>
+        <li class="more"><time datetime="2025-02-05">2025.02</time><span><span class="zh">參加中央研究院社會學研究所第七屆「春之鬧」研習營，主題為「AI 與社會」。</span><span class="en">Participated in the 7th Spring Workshop ("Chun Zhi Nao") on AI and Society, Institute of Sociology, Academia Sinica.</span></span></li>
+        <li class="more"><time datetime="2024-11-16">2024.11</time><span><span class="zh">獲教育部獎學金（加碼）。</span><span class="en">Awarded a Ministry of Education Scholarship (supplementary).</span></span></li>
+        <li class="more"><time datetime="2024-08">2024.08</time><span><span class="zh">以第一作者發表〈JudgementsCrawler 之介紹：專為法實證研究者所設計之司法院裁判書文本擷取工具〉，刊登於《當代法律》第 32 期。</span><span class="en">First-authored article introducing JudgementsCrawler, a judgment-retrieval tool for empirical legal research, published in <i>Contemporary Law Journal</i>, No. 32.</span></span></li>
+        <li class="more"><time datetime="2024-05">2024.05</time><span><span class="zh">獲選參加長風基金會「2024 長風新加坡團」，以「新加坡的活力與韌性」為主題，拜會新加坡政府機關、李光耀公共政策學院與新加坡國立大學。</span><span class="en">Selected for the Fair Winds Foundation's 2024 Singapore delegation on "Singapore's Vitality and Resilience," with visits to government agencies, the Lee Kuan Yew School of Public Policy and the National University of Singapore.</span></span></li>
+        <li class="more"><time datetime="2024-04-26">2024.04</time><span><span class="zh">與阮羿寧、歐予恩共同開發之「Le姊家事商談好夥伴」（指導教授：王道維），獲 AI Junior Award 2024 金獎及企業實務獎。</span><span class="en">"Le-Jie Family Mediation Partner," developed with Yi-Ning Ruan and Yu-En Ou under the supervision of Daw-Wei Wang, received the Gold Award and the Industry Practice Award at the AI Junior Award 2024.</span></span></li>
+        <li class="more"><time datetime="2023-11-27">2023.11</time><span><span class="zh">與遲佑成、黃千翔組成「AIFR的法務好夥伴」團隊（指導教授：王道維），以法律見解檢索平台獲經濟部第二屆 Tech New Stars 科技新秀大賽生成式 AI 組亞軍。</span><span class="en">With Yu-Cheng Chi and Chien-Hsiang Huang (team "AIFR Legal Partner," supervised by Daw-Wei Wang), won second place in the Generative AI track of the 2nd Tech New Stars Competition, Ministry of Economic Affairs, for a legal-opinion retrieval platform.</span></span></li>
+        <li class="more"><time datetime="2023-06-27">2023.06</time><span><span class="zh">以清華大學 CarbonEater 團隊成員身分，獲第三屆永續生活實驗室獎（Living Lab Project Awards）第二名及永續淨零獎。</span><span class="en">As a member of NTHU team CarbonEater, received Second Place and the Sustainable Net-Zero Award at the 3rd Living Lab Project Awards.</span></span></li>
+        <li class="more"><time datetime="2022-09">2022.09</time><span><span class="zh">與連孟琦教授於第 22 屆歐洲犯罪學年會（EUROCRIM 2022，西班牙馬拉加）共同發表 "Using AI to conduct sentencing research – an innovative approach to document analysis"；出席經費獲教育部補助。</span><span class="en">Presented "Using AI to conduct sentencing research – an innovative approach to document analysis" with Prof. Meng-Chi Lien at the 22nd Annual Conference of the European Society of Criminology (EUROCRIM 2022), Málaga, Spain, with a Ministry of Education conference travel grant.</span></span></li>
+        <li class="more"><time datetime="2022-08-01">2022.08</time><span><span class="zh">獲國立清華大學校長獎學金。</span><span class="en">Awarded the National Tsing Hua University President's Scholarship.</span></span></li>
+      </ul>
+      <button class="linkbtn" type="button" id="newsMore" aria-expanded="false"><span class="zh">更早的消息</span><span class="en">Earlier news</span></button>
+    </section>
+
+    <section id="publications">
+      <h2><svg aria-hidden="true"><use href="#plum"/></svg><span class="zh">著作</span><span class="en">Publications</span></h2>
+
+      <h3 style="margin-top:0"><span class="zh">期刊論文</span><span class="en">Journal articles</span></h3>
+      <ol class="pubs">
+        <li class="pub">
+          <div class="cite">
+            <span class="zh">連孟琦、<b>林雲貂</b>、王道維，<span class="t">〈使用統計分析與機器學習推動法事實研究──以槍砲案件確定判決的量刑為例〉</span>，《政大法學評論》，185 期，頁 249–312，2026 年 6 月。</span>
+            <span class="en">Lien, Meng-Chi, <b>Yun-Tiao Lin</b> &amp; Daw-Wei Wang (2026). <span class="t">Advancing Legal-Fact Research with Statistical Analysis and Machine Learning: Sentencing in Final Judgments on Firearms Cases.</span> <i>Chengchi Law Review</i> 185: 249–312. <span class="tr">[in Chinese]</span></span>
+          </div>
+          <div class="meta">
+            <span class="tag">TSSCI</span>
+            <button type="button" data-open="a1" aria-expanded="false"><span class="zh">摘要</span><span class="en">Summary</span></button>
+            <button type="button" data-open="b1" aria-expanded="false">BibTeX</button>
+            <a href="http://review.law.nccu.edu.tw/zh_tw/articles" target="_blank" rel="noopener"><span class="zh">期刊</span><span class="en">Journal</span></a>
+            <a href="https://blog.udn.com/dawweiwang/190901121" target="_blank" rel="noopener"><span class="zh">文章介紹</span><span class="en">Overview</span></a>
+          </div>
+          <div class="abs" id="a1" hidden>
+            <p class="zh">以 2018 至 2020 年間涉及《槍砲彈藥刀械管制條例》的 1,341 件確定判決為樣本。結果顯示量刑多集中在法定刑下限甚至更輕；累犯雖然常見，對刑度的影響卻有限，釋字第 775 號對累犯規定的實務影響也不大；「情堪憫恕」、自首與犯罪後態度等減輕事由則明顯影響刑度。機器學習模型預測刑期與實際刑期的平均誤差約 4.42 個月，顯示量刑模式具有相當的可預測性。</p>
+            <p class="en">Based on 1,341 final judgments (2018–2020) under the Controlling Guns, Ammunition and Knives Act. Sentences cluster at or below the statutory minimum; recidivism is common but has limited effect on sentence length, and J.Y. Interpretation No. 775 changed little in practice. Mitigating factors such as circumstances warranting sympathy, voluntary surrender and post-offence attitude matter a great deal. Machine-learning models predict sentence length with a mean error of about 4.42 months.</p>
+            <p class="src"><span class="zh">（依公開之論文介紹整理）</span><span class="en">(Summarized from public descriptions of the article.)</span></p>
+          </div>
+<pre class="bib" id="b1" hidden>@article{lien2026firearms,
+  author  = {連孟琦 and 林雲貂 and 王道維},
+  title   = {使用統計分析與機器學習推動法事實研究──以槍砲案件確定判決的量刑為例},
+  journal = {政大法學評論},
+  number  = {185},
+  pages   = {249--312},
+  year    = {2026},
+  month   = jun
+}</pre>
+        </li>
+
+        <li class="pub">
+          <div class="cite">
+            <span class="zh">阮羿寧、<b>林雲貂</b>、林昀嫺、施睿誼、張銀海、王道維，<span class="t">〈生成式人工智慧於親權事件調解之應用──Le姐家事商談好夥伴的設計理念與實務功能說明〉</span>，《當代法律》，41 期，頁 37–54，2025 年 5 月。</span>
+            <span class="en">Ruan, Yi-Ning, <b>Yun-Tiao Lin</b>, Yun-Hsien Lin, Rui-Yi Shih, Yin-Hai Chang &amp; Daw-Wei Wang (2025). <span class="t">Applying Generative AI to Child-Custody Mediation: Design and Functions of the "Le-Jie" Family Mediation Assistant.</span> <i>Contemporary Law Journal</i> 41: 37–54. <span class="tr">[in Chinese]</span></span>
+          </div>
+          <div class="meta">
+            <button type="button" data-open="a2" aria-expanded="false"><span class="zh">摘要</span><span class="en">Summary</span></button>
+            <button type="button" data-open="b2" aria-expanded="false">BibTeX</button>
+            <a href="https://lawdata.com.tw/tw/detail.aspx?no=537470" target="_blank" rel="noopener"><span class="zh">月旦知識庫</span><span class="en">Angle Lawdata</span></a>
+            <a href="https://blog.udn.com/dawweiwang/182489133" target="_blank" rel="noopener"><span class="zh">文章介紹</span><span class="en">Overview</span></a>
+          </div>
+          <div class="abs" id="a2" hidden>
+            <p class="zh">親權訴訟困難、調解不易，社工能參與的程度也有限。本文介紹以 GPT-4o 開發的對話機器人「Le姐家事商談好夥伴」：模仿家事調解委員，以結構化問答請使用者陳述父母雙方的條件，作為當事人與調解委員、社工之間的橋樑，幫助當事人更理性地看待自己的處境，並了解法院在親權裁判中會考量哪些因素。系統以團隊先前的 AI 輔助親權裁判預測系統為基礎。</p>
+            <p class="en">Custody litigation is hard, mediation is difficult, and social workers can only do so much. This article introduces "Le-Jie," a GPT-4o chatbot that emulates a family-court mediator: through structured questions it asks users to describe each parent's circumstances, bridging parties, mediators and social workers, and helping parties see their situation more calmly and understand what courts weigh in custody decisions. It builds on the team's earlier AI-assisted custody-prediction system.</p>
+          </div>
+<pre class="bib" id="b2" hidden>@article{ruan2025lejie,
+  author  = {阮羿寧 and 林雲貂 and 林昀嫺 and 施睿誼 and 張銀海 and 王道維},
+  title   = {生成式人工智慧於親權事件調解之應用──Le姐家事商談好夥伴的設計理念與實務功能說明},
+  journal = {當代法律},
+  number  = {41},
+  pages   = {37--54},
+  year    = {2025},
+  month   = may
+}</pre>
+        </li>
+
+        <li class="pub">
+          <div class="cite">
+            <span class="zh"><b>林雲貂</b>、連孟琦、王道維，<span class="t">〈JudgementsCrawler 之介紹：專為法實證研究者所設計之司法院裁判書文本擷取工具〉</span>，《當代法律》，32 期，頁 51–63，2024 年 8 月。</span>
+            <span class="en"><b>Lin, Yun-Tiao</b>, Meng-Chi Lien &amp; Daw-Wei Wang (2024). <span class="t">Introducing JudgementsCrawler: A Judgment-Retrieval Tool for Empirical Legal Researchers.</span> <i>Contemporary Law Journal</i> 32: 51–63. <span class="tr">[in Chinese]</span></span>
+          </div>
+          <div class="meta">
+            <button type="button" data-open="a3" aria-expanded="false"><span class="zh">摘要</span><span class="en">Summary</span></button>
+            <button type="button" data-open="b3" aria-expanded="false">BibTeX</button>
+            <a href="https://www.airitilibrary.com/Article/Detail/P20240521001-N202409120012-00007" target="_blank" rel="noopener"><span class="zh">華藝</span><span class="en">Airiti</span></a>
+            <a href="https://www.lawbank.com.tw/treatise/pl_article.aspx?AID=P000266589" target="_blank" rel="noopener"><span class="zh">法源</span><span class="en">Lawbank</span></a>
+            <a href="#software"><span class="zh">工具下載</span><span class="en">Software</span></a>
+          </div>
+          <div class="abs" id="a3" hidden>
+            <p class="zh">法實證研究需要大量裁判書，但研究生透過司法院網站手動下載，往往只能取得數百到兩千篇左右。JudgementsCrawler 讓不熟悉程式的法律研究者，在熟悉的司法院裁判書查詢介面上，依關鍵字或指定範圍批次擷取全文。工具以 C# 撰寫、封裝為單一執行檔，目前支援 Windows。</p>
+            <p class="en">Empirical legal research needs many judgments, yet students downloading by hand from the Judicial Yuan website usually end up with a few hundred to about two thousand. JudgementsCrawler lets legal researchers without programming experience batch-retrieve full texts by keyword or range through the familiar Judicial Yuan search interface. Written in C# as a single executable; Windows only.</p>
+          </div>
+<pre class="bib" id="b3" hidden>@article{lin2024judgementscrawler,
+  author  = {林雲貂 and 連孟琦 and 王道維},
+  title   = {JudgementsCrawler之介紹：專為法實證研究者所設計之司法院裁判書文本擷取工具},
+  journal = {當代法律},
+  number  = {32},
+  pages   = {51--63},
+  year    = {2024},
+  month   = aug
+}</pre>
+        </li>
+      </ol>
+
+      <h3><span class="zh">研討會論文</span><span class="en">Conference presentations</span></h3>
+      <ol class="pubs">
+        <li class="pub">
+          <div class="cite">
+            <span class="zh">盧映潔、<b>林雲貂</b>，<span class="t">〈AI 於量刑預測之應用：以毒品案件為例〉</span>，第 29 屆全國科技法律研討會，「AI 時代下的刑事偵查與科技監控」場次，臺北：張榮發基金會國際會議中心，2025 年 11 月 20–21 日。</span>
+            <span class="en">Lu, Ying-Chieh &amp; <b>Yun-Tiao Lin</b> (2025). <span class="t">Application of Artificial Intelligence in Sentencing Prediction: An Analysis Based on Drug-Related Cases.</span> 29th International Conference on Technology Law, session on Criminal Investigation and Technological Surveillance in the Age of AI, Taipei, 20–21 November. <span class="tr">[in Chinese]</span></span>
+          </div>
+          <div class="meta">
+            <span class="note"><span class="zh">口頭發表</span><span class="en">Oral presentation</span></span>
+            <button type="button" data-open="a6" aria-expanded="false"><span class="zh">說明</span><span class="en">Details</span></button>
+            <button type="button" data-open="b6" aria-expanded="false">BibTeX</button>
+          </div>
+          <div class="abs" id="a6" hidden>
+            <p class="zh">由盧映潔教授說明毒品案件的人工標註，再由林雲貂報告以 XGBoost 與深度神經網路（DNN）進行量刑預測及特徵重要性分析的結果，探討機器學習能否在毒品案件的量刑上提供更可驗證、更透明的支持。報告中並介紹量刑預測系統的使用：除預測刑度外，也透過向量距離提供相似案例及可能的非常態判決，供使用者參考。場次主持人為邱忠義法官，同場與談者包括法務部調查局資通安全處魯志遠科長、政治大學安倍晉三研究中心戴凡芹資深研究員。</p>
+            <p class="en">Prof. Ying-Chieh Lu first presented the manual annotation of drug cases; Yun-Tiao Lin then reported sentence-prediction and feature-importance results from XGBoost and deep neural network (DNN) models, asking whether machine learning can offer more verifiable and transparent support for sentencing in drug cases. The talk also demonstrated the sentencing prediction system, which besides predicting sentences retrieves similar cases by vector distance and flags potentially atypical judgments.</p>
+          </div>
+<pre class="bib" id="b6" hidden>@inproceedings{lu2025drug,
+  author    = {盧映潔 and 林雲貂},
+  title     = {AI 於量刑預測之應用：以毒品案件為例},
+  booktitle = {第 29 屆全國科技法律研討會},
+  address   = {臺北},
+  year      = {2025},
+  month     = nov
+}</pre>
+        </li>
+
+        <li class="pub">
+          <div class="cite">
+            <b>Lin, Yun-Tiao</b>, Meng-Chi Lien &amp; Daw-Wei Wang (2025). <span class="t">A Quantitative and Empirical Study of Sentencing Disparities in Aggravated Fraud Cases through Statistical and Machine Learning Approaches.</span> <span class="zh">第 25 屆歐洲犯罪學年會（EUROCRIM 2025），希臘雅典，2025 年 9 月 3–6 日。</span><span class="en">25th Annual Conference of the European Society of Criminology (EUROCRIM 2025), Athens, Greece, 3–6 September.</span>
+          </div>
+          <div class="meta">
+            <span class="note"><span class="zh">口頭發表</span><span class="en">Oral presentation</span></span>
+            <button type="button" data-open="a4" aria-expanded="false"><span class="zh">說明</span><span class="en">Details</span></button>
+            <button type="button" data-open="b4" aria-expanded="false">BibTeX</button>
+            <a href="https://eurocrim2025.com/scientific-programme-structure/" target="_blank" rel="noopener"><span class="zh">大會議程</span><span class="en">Programme</span></a>
+          </div>
+          <div class="abs" id="a4" hidden>
+            <p class="zh">本研究為博士論文的一部分，聚焦刑法第 339 條之 4 加重詐欺案件：從法條適用與量刑審酌事項出發進行分層特徵建構，以機器學習建立刑期預測模型，透過誤差評估與特徵重要性分析，釐清影響裁判結果的主要因素及其重要性，嘗試以可解釋的 AI 模型回應量刑落差等實務困境，並回應司法界對「量刑是否公正」與「AI 如何協助裁判透明化」的關注。會議於雅典 The American College of Greece 舉行；出席經費獲國科會補助國內研究生出席國際學術會議。</p>
+            <p class="en">Part of Lin's doctoral research on aggravated fraud under Article 339-4 of the Criminal Code. Starting from statutory provisions and sentencing considerations, the study builds layered features, trains sentence-prediction models, and uses error analysis and feature importance to identify the main factors behind outcomes, using explainable AI to address sentencing disparities and questions about fairness and judicial transparency. Held at The American College of Greece, Athens; attendance funded by an NSTC travel grant for graduate students.</p>
+          </div>
+<pre class="bib" id="b4" hidden>@inproceedings{lin2025eurocrim,
+  author    = {Lin, Yun-Tiao and Lien, Meng-Chi and Wang, Daw-Wei},
+  title     = {A Quantitative and Empirical Study of Sentencing Disparities in Aggravated Fraud Cases through Statistical and Machine Learning Approaches},
+  booktitle = {25th Annual Conference of the European Society of Criminology (EUROCRIM 2025)},
+  address   = {Athens, Greece},
+  year      = {2025},
+  month     = sep
+}</pre>
+        </li>
+
+        <li class="pub">
+          <div class="cite">
+            Lien, Meng-Chi &amp; <b>Yun-Tiao Lin</b> (2022). <span class="t">Using AI to conduct sentencing research – an innovative approach to document analysis.</span> <span class="zh">第 22 屆歐洲犯罪學年會（EUROCRIM 2022），西班牙馬拉加，2022 年 9 月 23 日。</span><span class="en">22nd Annual Conference of the European Society of Criminology (EUROCRIM 2022), Málaga, Spain, 23 September.</span>
+          </div>
+          <div class="meta">
+            <button type="button" data-open="a5" aria-expanded="false"><span class="zh">說明</span><span class="en">Details</span></button>
+            <button type="button" data-open="b5" aria-expanded="false">BibTeX</button>
+            <a href="https://esc-eurocrim.org/v2/previous-conferences/" target="_blank" rel="noopener"><span class="zh">歷屆年會</span><span class="en">Past conferences</span></a>
+          </div>
+          <div class="abs" id="a5" hidden>
+            <p class="zh">介紹以 AI 進行量刑研究、分析裁判書文本的方法。出席經費獲教育部補助出席國際學術會議。</p>
+            <p class="en">Introduces an AI-based approach to analysing judgment texts for sentencing research. Attendance funded by a Ministry of Education conference travel grant.</p>
+          </div>
+<pre class="bib" id="b5" hidden>@inproceedings{lien2022eurocrim,
+  author    = {Lien, Meng-Chi and Lin, Yun-Tiao},
+  title     = {Using AI to conduct sentencing research -- an innovative approach to document analysis},
+  booktitle = {22nd Annual Conference of the European Society of Criminology (EUROCRIM 2022)},
+  address   = {M{\'a}laga, Spain},
+  year      = {2022},
+  month     = sep
+}</pre>
+        </li>
+      </ol>
+      <p style="margin-top:14px;font-size:14px"><a href="publications.bib" download><span class="zh">下載全部 BibTeX</span><span class="en">Download all BibTeX</span></a></p>
+    </section>
+
+    <section id="projects">
+      <h2><svg aria-hidden="true"><use href="#plum"/></svg><span class="zh">研究計畫</span><span class="en">Projects</span></h2>
+
+      <div class="item">
+        <h3><span class="zh">量刑資訊系統之 AI 標註與量刑預測</span><span class="en">AI Annotation and Sentence Prediction for the Sentencing Information System</span></h3>
+        <div class="sub"><span class="zh">主持：王道維、連孟琦（清華大學），盧映潔、謝國欣（中正大學）</span><span class="en">PIs: Daw-Wei Wang, Meng-Chi Lien (NTHU); Ying-Chieh Lu, Kuo-Hsin Hsieh (CCU)</span></div>
+        <p class="zh">配合司法院的量刑資訊系統，處理槍砲彈藥、妨害性自主與毒品三類案件。每一類都由法律人員人工標註一千篇以上的判決、取得五千句以上的量刑因子，再以此建立自動標註流程。在此基礎上發展量刑預測系統：以機器學習預測刑度，並透過向量距離提供相似案例及可能的非常態判決，供使用者參考。</p>
+        <p class="en">Supporting the Judicial Yuan's sentencing information system for firearms, sexual-autonomy and drug offences. For each category, legally trained annotators labelled over 1,000 judgments and more than 5,000 sentencing-factor sentences, which then fed an automated annotation pipeline. Building on this, the team developed a sentencing prediction system that predicts sentences with machine learning and retrieves similar cases by vector distance, flagging potentially atypical judgments.</p>
+        <div class="role"><span class="zh"><b>負責工作：</b>技術團隊成員；負責毒品案件的機器學習量刑預測（XGBoost、DNN）與特徵重要性分析。</span><span class="en"><b>Role:</b> technical team member; machine-learning sentence prediction (XGBoost, DNN) and feature-importance analysis for drug cases.</span> <a href="https://www.phys.nthu.edu.tw/~aicmt/Sentencing%20Information%20System%20Project.html" target="_blank" rel="noopener"><span class="zh">計畫頁面</span><span class="en">Project page</span></a></div>
+      </div>
+
+      <div class="item">
+        <h3><span class="zh">自然語言處理應用於民事裁判預測</span><span class="en">NLP for Predicting Child-Custody Rulings</span></h3>
+        <div class="sub"><span class="zh">科技部 AI 人文社會領域計畫</span><span class="en">Ministry of Science and Technology, AI for Humanities &amp; Social Sciences</span></div>
+        <p class="zh">從親權酌定案件出發，探討「子女最佳利益」在實務上如何被判斷，以及 AI 能否學會這樣的判斷。研究蒐集 2015 至 2017 年約 2,620 篇親權判決並人工標註，再以 LDA 主題分析、XGBoost 等方法進行分類與預測。</p>
+        <p class="en">Starting from child-custody cases, the project asks how the "best interests of the child" are judged in practice and whether AI can learn that judgment. About 2,620 custody rulings (2015–2017) were annotated and analyzed with LDA topic models and XGBoost classifiers.</p>
+        <div class="role"><span class="zh"><b>負責工作：</b>判決書資料處理。</span><span class="en"><b>Role:</b> judgment data processing.</span> <a href="http://www.phys.nthu.edu.tw/~aicmt/Civil%20Law%20Project.html" target="_blank" rel="noopener"><span class="zh">計畫頁面</span><span class="en">Project page</span></a></div>
+      </div>
+
+      <div class="item">
+        <h3><span class="zh">Le姊家事商談好夥伴</span><span class="en">"Le-Jie" Family Mediation Partner</span><span class="award"><span class="zh">AI Junior Award 2024 金獎</span><span class="en">AI Junior Award 2024 Gold</span></span></h3>
+        <div class="sub"><span class="zh">阮羿寧、林雲貂、歐予恩；指導：王道維</span><span class="en">Yi-Ning Ruan, Yun-Tiao Lin, Yu-En Ou; advisor: Daw-Wei Wang</span></div>
+        <p class="zh">結合生成式 AI 與親權判決模型的家事協商輔助系統。由 GPT-4o 扮演調解委員，引導當事人有條理地說明雙方條件，並參照法院在親權裁判中的考量。在 2024 臺灣人工智慧年會的 AI Junior Award 總決賽獲得金獎與企業實務獎。</p>
+        <p class="en">A family-negotiation assistant combining generative AI with a custody-ruling model. GPT-4o plays the mediator, helping parties lay out both parents' circumstances in an orderly way with reference to what courts consider. Won the Gold Award and Industry Practice Award at the AI Junior Award 2024 finals (Taiwan AI EXPO).</p>
+        <div class="role"><a href="https://www.youtube.com/watch?v=r6hBUPKH11g" target="_blank" rel="noopener"><span class="zh">展示影片</span><span class="en">Demo video</span></a> · <a href="https://nthuhssai.site.nthu.edu.tw/p/16-1535-267790.php" target="_blank" rel="noopener"><span class="zh">得獎消息</span><span class="en">Award news</span></a></div>
+      </div>
+
+      <div class="item">
+        <h3><span class="zh">法律見解檢索平台</span><span class="en">Legal-Opinion Retrieval Platform</span><span class="award"><span class="zh">科技新秀大賽 生成式 AI 組亞軍</span><span class="en">Tech New Stars 2023, 2nd Place</span></span></h3>
+        <div class="sub"><span class="zh">「AIFR的法務好夥伴」團隊：林雲貂、遲佑成、黃千翔；指導：王道維</span><span class="en">Team "AIFR Legal Partner": Yun-Tiao Lin, Yu-Cheng Chi, Chien-Hsiang Huang; advisor: Daw-Wei Wang</span></div>
+        <p class="zh">以裁判書大數據建立的法律見解平台，運用生成式 AI 協助法律工作者快速找到高等法院與最高法院過往的見解與判決，縮短法律實務與法規之間的落差。於 2023 年經濟部第二屆 Tech New Stars 科技新秀大賽生成式 AI 組獲得亞軍。</p>
+        <p class="en">A legal-opinion platform built on large-scale judgment data that uses generative AI to help legal professionals quickly locate prior opinions and rulings of the High Court and Supreme Court. Won second place in the Generative AI track of the 2023 Tech New Stars Competition held by the Ministry of Economic Affairs.</p>
+        <div class="role"><a href="https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&amp;menu_id=40&amp;news_id=113085" target="_blank" rel="noopener"><span class="zh">經濟部新聞稿</span><span class="en">MOEA press release</span></a></div>
+      </div>
+    </section>
+
+    <section id="software">
+      <h2><svg aria-hidden="true"><use href="#plum"/></svg><span class="zh">工具</span><span class="en">Software</span></h2>
+
+      <div class="item">
+        <h3>JudgementsCrawler</h3>
+        <div class="sub">C# · Windows · <span class="zh">2024</span><span class="en">2024</span></div>
+        <p class="zh">司法院裁判書系統的文本擷取工具。在視窗介面設定搜尋條件後，就能依關鍵字或指定範圍自動擷取裁判書的標題與全文，不用再一篇一篇下載。封裝成單一執行檔，不需另外安裝套件，由清華大學人文社會 AI 應用與發展研究中心提供下載。</p>
+        <p class="en">A text-retrieval tool for the Judicial Yuan judgment database. Set search criteria in a simple window and it retrieves titles and full texts by keyword or range, no more one-by-one downloads. Ships as a single executable with nothing else to install; distributed by NTHU's Center for Humanities and Social Sciences AI Applications.</p>
+        <div class="role"><a href="https://nthuhssai.site.nthu.edu.tw/p/404-1535-270314.php" target="_blank" rel="noopener"><span class="zh">下載與使用說明</span><span class="en">Download &amp; guide</span></a></div>
+      </div>
+
+      <div class="item">
+        <h3><span class="zh">單機版 PDF 增能工具</span><span class="en">Offline PDF Enhancement Tool</span></h3>
+        <div class="sub"><span class="zh">2026</span><span class="en">2026</span></div>
+        <p class="zh">給行政人員用的 PDF 文書處理小工具，在自己的電腦上就能處理，文件不必上傳到網路服務。根據多年專任助理的實務經驗，借助 AI 獨立開發。</p>
+        <p class="en">A small PDF utility for administrative staff that runs entirely on your own computer, so documents never need to be uploaded to an online service. Built independently with AI assistance, based on years of hands-on work as a full-time assistant.</p>
+        <div class="role"><a href="https://blog.udn.com/dawweiwang/article?f_ART_CATE=657563" target="_blank" rel="noopener"><span class="zh">開發分享</span><span class="en">Announcement</span></a></div>
+      </div>
+    </section>
+
+    <section id="activities">
+      <h2><svg aria-hidden="true"><use href="#plum"/></svg><span class="zh">學術交流與研習</span><span class="en">Conferences, Exchange &amp; Training</span></h2>
+      <ul class="acts">
+        <li><span class="y">2026</span><div>
+          <div class="t"><span class="zh">中央研究院 社會科學計量方法研習營（ISSM）</span><span class="en">Institute for Social Science Methodology (ISSM), Academia Sinica</span></div>
+          <div class="d"><span class="zh">臺北，2026 年 7 月 15–31 日。獲林繼文老師紀念獎學金。</span><span class="en">Taipei, 15–31 July 2026. Recipient of the Jih-wen Lin Memorial Scholarship.</span> <a href="https://issm.com.tw/" target="_blank" rel="noopener">ISSM</a></div>
+        </div></li>
+        <li><span class="y">2025</span><div>
+          <div class="t"><span class="zh">第 29 屆全國科技法律研討會</span><span class="en">29th International Conference on Technology Law</span></div>
+          <div class="d"><span class="zh">臺北，張榮發基金會國際會議中心，2025 年 11 月 20–21 日。於「AI 時代下的刑事偵查與科技監控」場次（主持人：邱忠義法官）與盧映潔教授共同發表毒品案件量刑預測研究，並介紹量刑預測系統。</span><span class="en">Taipei, 20–21 November 2025. Presented research on sentence prediction in drug cases with Prof. Ying-Chieh Lu in the session on Criminal Investigation and Technological Surveillance in the Age of AI, and demonstrated the sentencing prediction system.</span></div>
+        </div></li>
+        <li><span class="y">2025</span><div>
+          <div class="t"><span class="zh">第 25 屆歐洲犯罪學年會（EUROCRIM 2025）</span><span class="en">25th Annual Conference of the European Society of Criminology (EUROCRIM 2025)</span></div>
+          <div class="d"><span class="zh">希臘雅典，The American College of Greece，2025 年 9 月 3–6 日。大會主題為「Transformations and Challenges of Criminal Justice Systems」，約 2,200 位來自 45 個國家的學者與會。口頭發表博士論文之加重詐欺案件量刑差異研究；國科會補助。</span><span class="en">The American College of Greece, Athens, 3–6 September 2025. Conference theme: "Transformations and Challenges of Criminal Justice Systems," with about 2,200 participants from 45 countries. Oral presentation of dissertation research on sentencing disparities in aggravated fraud cases; NSTC travel grant.</span></div>
+        </div></li>
+        <li><span class="y">2025</span><div>
+          <div class="t"><span class="zh">中央研究院社會學研究所 第七屆「春之鬧」研習營：AI 與社會</span><span class="en">7th Spring Workshop ("Chun Zhi Nao"): AI and Society, Institute of Sociology, Academia Sinica</span></div>
+          <div class="d"><span class="zh">臺北，2025 年 2 月 5–8 日。社會所兩年一度、為期四天三夜的研習營，議題涵蓋 AI 對人性與社會的影響、法律與管制、語言模型、人機互動與倫理。小組實作以大語言模型輔助一般使用者甄別錯假訊息的能力為題，比較雲端大模型與地端小模型的表現。</span><span class="en">Taipei, 5–8 February 2025. The Institute of Sociology's biennial four-day workshop, covering AI's impact on society, law and regulation, language models, human–computer interaction and ethics. The group project tested how well LLMs help non-experts identify misinformation, comparing cloud-based large models with locally run small models.</span> <a href="https://www.ios.sinica.edu.tw/workshop.php?id=24" target="_blank" rel="noopener"><span class="zh">活動頁面</span><span class="en">Workshop page</span></a></div>
+        </div></li>
+        <li><span class="y">2024</span><div>
+          <div class="t"><span class="zh">長風基金會 2024 長風新加坡團</span><span class="en">Fair Winds Foundation, 2024 Singapore Delegation</span></div>
+          <div class="d"><span class="zh">新加坡，2024 年 5 月。主題「新加坡的活力與韌性」，拜會政府機關、李光耀公共政策學院、新加坡國立大學，並參訪金融產業與新創企業。</span><span class="en">Singapore, May 2024. Theme: "Singapore's Vitality and Resilience." Visits to government agencies, the Lee Kuan Yew School of Public Policy, the National University of Singapore, financial institutions and start-ups.</span> <a href="https://fairwindsfoundation.org/activity/%E9%95%B7%E9%A2%A8%E6%B5%B7%E5%A4%96%E7%87%9F/5/2024%E9%95%B7%E9%A2%A8%E6%96%B0%E5%8A%A0%E5%9D%A1%E5%9C%98%E9%96%8B%E5%A7%8B%E7%94%84%E9%81%B8%E5%9B%89!!!/118" target="_blank" rel="noopener"><span class="zh">活動說明</span><span class="en">Programme</span></a></div>
+        </div></li>
+        <li><span class="y">2022</span><div>
+          <div class="t"><span class="zh">第 22 屆歐洲犯罪學年會（EUROCRIM 2022）</span><span class="en">22nd Annual Conference of the European Society of Criminology (EUROCRIM 2022)</span></div>
+          <div class="d"><span class="zh">西班牙馬拉加，2022 年 9 月 21–24 日。與連孟琦教授共同發表 "Using AI to conduct sentencing research – an innovative approach to document analysis"；教育部補助出席國際學術會議。</span><span class="en">Málaga, Spain, 21–24 September 2022. Presented "Using AI to conduct sentencing research – an innovative approach to document analysis" with Prof. Meng-Chi Lien; Ministry of Education conference travel grant.</span></div>
+        </div></li>
+      </ul>
+    </section>
+
+    <section id="awards">
+      <h2><svg aria-hidden="true"><use href="#plum"/></svg><span class="zh">獎項與補助</span><span class="en">Awards &amp; Grants</span></h2>
+      <ul class="awards">
+        <li><span class="y">2026</span><span><span class="zh">林繼文老師紀念獎學金（中央研究院社會科學計量方法研習營）</span><span class="en">Jih-wen Lin Memorial Scholarship, Institute for Social Science Methodology, Academia Sinica</span></span></li>
+        <li><span class="y">2025</span><span><span class="zh">國科會補助國內研究生出席國際學術會議（EUROCRIM 2025，雅典）</span><span class="en">NSTC Travel Grant for Graduate Students to Attend International Conferences (EUROCRIM 2025, Athens)</span></span></li>
+        <li><span class="y">2024</span><span><span class="zh">教育部獎學金（加碼）</span><span class="en">Ministry of Education Scholarship (supplementary)</span></span></li>
+        <li><span class="y">2024</span><span><span class="zh">AI Junior Award 2024 金獎、企業實務獎（Le姊家事商談好夥伴）</span><span class="en">AI Junior Award 2024, Gold Award &amp; Industry Practice Award ("Le-Jie")</span></span></li>
+        <li><span class="y">2023</span><span><span class="zh">經濟部第二屆 Tech New Stars 科技新秀大賽 生成式 AI 組亞軍（AIFR的法務好夥伴）</span><span class="en">2nd Tech New Stars Competition (Ministry of Economic Affairs), Generative AI Track, Second Place</span></span></li>
+        <li><span class="y">2023</span><span><span class="zh">第三屆永續生活實驗室獎 第二名、永續淨零獎（CarbonEater 團隊）</span><span class="en">3rd Living Lab Project Awards, Second Place &amp; Sustainable Net-Zero Award (team CarbonEater)</span></span></li>
+        <li><span class="y">2022</span><span><span class="zh">教育部補助出席國際學術會議（EUROCRIM 2022，馬拉加）</span><span class="en">Ministry of Education Conference Travel Grant (EUROCRIM 2022, Málaga)</span></span></li>
+        <li><span class="y">2022</span><span><span class="zh">國立清華大學校長獎學金</span><span class="en">NTHU President's Scholarship</span></span></li>
+      </ul>
+    </section>
+
+    <footer>
+      <div><svg class="plum" aria-hidden="true"><use href="#plum"/></svg><span class="zh">國立清華大學 跨院國際博士班學位學程｜300044 新竹市東區光復路二段 101 號</span><span class="en">iPhD Program, National Tsing Hua University · No. 101, Sec. 2, Kuang-Fu Rd., Hsinchu 300044, Taiwan</span></div>
+      <div><span class="zh">最後更新：2026 年 11 月</span><span class="en">Last updated: November 2026</span></div>
+    </footer>
+  </main>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* 在這裡填入個人連結，留空的項目不會顯示。 */
+const SITE_CONFIG = {
+  email: "",          // 例 "name@example.com"
+  googleScholar: "",  // 例 "https://scholar.google.com/citations?user=XXXX"
+  orcid: "",          // 例 "https://orcid.org/0000-0000-0000-0000"
+  github: "",         // 例 "https://github.com/your-username"
+  cv: ""              // 例 "cv.pdf"
+};
+
+(function () {
+  var root = document.documentElement;
+  function get(k){ try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function set(k, v){ try { localStorage.setItem(k, v); } catch (e) {} }
+
+  /* 語言 */
+  var titles = { "zh-Hant": "林雲貂 Yun-Tiao Lin", "en": "Yun-Tiao Lin 林雲貂" };
+  var langBtns = document.querySelectorAll(".lang button");
+  function setLang(l) {
+    root.lang = l;
+    document.title = titles[l];
+    langBtns.forEach(function (b) { b.setAttribute("aria-current", String(b.dataset.lang === l)); });
+    set("lang", l);
+  }
+  var q = new URLSearchParams(location.search).get("lang");
+  setLang(q === "en" ? "en" : q === "zh" ? "zh-Hant" : (get("lang") === "en" ? "en" : "zh-Hant"));
+  langBtns.forEach(function (b) { b.addEventListener("click", function () { setLang(b.dataset.lang); }); });
+
+  /* 個人連結 */
+  var list = document.getElementById("contact");
+  [["email", "Email", function (v) { return "mailto:" + v; }],
+   ["googleScholar", "Google Scholar"], ["orcid", "ORCID"], ["github", "GitHub"], ["cv", "CV"]]
+  .forEach(function (d) {
+    var v = (SITE_CONFIG[d[0]] || "").trim();
+    if (!v) return;
+    var li = document.createElement("li"), a = document.createElement("a");
+    a.textContent = d[1];
+    a.href = d[2] ? d[2](v) : v;
+    if (d[0] !== "email") { a.target = "_blank"; a.rel = "noopener"; }
+    li.appendChild(a);
+    list.insertBefore(li, list.firstChild && d[0] === "email" ? list.firstChild : null);
+  });
+
+  /* 摘要、BibTeX */
+  var toast = document.getElementById("toast"), tt;
+  document.querySelectorAll("[data-open]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var el = document.getElementById(btn.dataset.open);
+      var open = el.hidden;
+      el.hidden = !open;
+      btn.setAttribute("aria-expanded", String(open));
+      if (open && el.classList.contains("bib") && navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(el.textContent).then(function () {
+          toast.textContent = root.lang === "en" ? "BibTeX copied" : "已複製 BibTeX";
+          toast.classList.add("show");
+          clearTimeout(tt); tt = setTimeout(function () { toast.classList.remove("show"); }, 1600);
+        }).catch(function () {});
+      }
+    });
+  });
+
+  /* 近況：更早的消息 */
+  var news = document.getElementById("newsList"), more = document.getElementById("newsMore");
+  more.addEventListener("click", function () {
+    var open = news.classList.toggle("open");
+    more.setAttribute("aria-expanded", String(open));
+    more.hidden = open;
+  });
+
+  /* 側欄目錄標示目前段落 */
+  var links = Array.prototype.slice.call(document.querySelectorAll(".toc a"));
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        links.forEach(function (a) { a.classList.toggle("on", a.getAttribute("href") === "#" + e.target.id); });
+      });
+    }, { rootMargin: "-30% 0px -60% 0px" });
+    links.forEach(function (a) { var s = document.querySelector(a.getAttribute("href")); if (s) io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
