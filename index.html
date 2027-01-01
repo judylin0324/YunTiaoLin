@@ -133,7 +133,7 @@ html[lang="en"] h3{font-size:18px;line-height:1.35}
 .lead p+p{margin-top:.8em}
 #about details{margin-top:18px}
 #about .duo{margin-top:18px}
-#about .wide{grid-column:1/-1}
+.duo>.wide{grid-column:1/-1}
 html[lang="en"] .lead{font-size:20px;line-height:1.6}
 #about h3{color:var(--purple);padding-bottom:8px;margin-bottom:12px;border-bottom:1px solid var(--rule)}
 #about .thesis p{color:var(--ink-2)}
@@ -177,7 +177,6 @@ pre.bib{font:13px/1.65 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;whit
 /* 計畫、系統與工具 */
 .item{display:flex;flex-direction:column;border-top:2px solid var(--purple);padding-top:16px}
 .item h3{font-size:18px}
-.duo>.item:last-child:nth-child(odd){grid-column:1/-1}
 .item .award{display:block;margin-top:2px;font-size:14.5px;color:var(--plum)}
 .item .sub{margin-top:4px;font-size:14px;line-height:1.65;color:var(--ink-3)}
 .item p{margin-top:10px;font-size:15.5px;color:var(--ink-2)}
@@ -663,19 +662,33 @@ footer .plum{width:14px;height:14px;color:#eda6c8;vertical-align:-1px;margin-rig
       <h2><svg aria-hidden="true"><use href="#plum"/></svg><span><span class="zh">系統與工具</span><span class="en">Systems &amp; Tools</span></span></h2>
       <div class="body">
         <div class="duo">
-      <div class="item">
-        <h3>JudgementsCrawler</h3>
-        <div class="sub">C# · Windows · macOS · 2024</div>
-        <p class="zh">司法院裁判書系統的文本擷取工具。在視窗介面設定查詢條件後，就能批次取得裁判書清單與全文，不用再一篇一篇下載；也可以擷取歷審裁判，並篩選確定判決。下載解壓縮即可使用，不需另外安裝。</p>
-        <p class="en">A text-retrieval tool for the Judicial Yuan judgment database. Set search criteria in a simple window and it retrieves lists and full texts of judgments in batches, no more one-by-one downloads. It can also collect a case's judgments at every court level and filter for final judgments. Just download and unzip; nothing to install.</p>
-        <div class="role"><a href="https://hssai-verdictstudy.phys.nthu.edu.tw/judgementscrawler" target="_blank" rel="noopener"><span class="zh">下載與使用說明</span><span class="en">Download &amp; guide</span></a> · <a href="https://nthuhssai.site.nthu.edu.tw/p/404-1535-270314.php" target="_blank" rel="noopener"><span class="zh">研究中心介紹</span><span class="en">Center page</span></a></div>
+      <div class="item wide">
+        <h3><span class="nb">JudgementsCrawler ＆</span> <span class="nb">ProsecutionCrawler</span></h3>
+        <div class="sub">C# · Windows · macOS</div>
+        <p class="zh">兩個可以搭配使用的文本擷取工具。JudgementsCrawler 從司法院裁判書系統批次取得裁判書全文與歷審裁判，並可篩選確定判決；ProsecutionCrawler 從法務部「檢察機關公開書類查詢系統」批次取得起訴書、聲請簡易判決處刑書等檢察書類全文，並找出每份書類對應的法院判決。對應清單可直接匯入 JudgementsCrawler，將偵查、起訴到判決串成可對照的資料。下載解壓縮即可使用，不需另外安裝。</p>
+        <p class="en">Two text-retrieval tools designed to work together. JudgementsCrawler retrieves full texts and every court level of a case from the Judicial Yuan judgment database in batches, and can filter for final judgments. ProsecutionCrawler retrieves indictments, applications for summary judgment and other prosecutorial documents from the Ministry of Justice's public database, and finds the court judgment that corresponds to each. The resulting list can be imported straight into JudgementsCrawler, linking investigation, prosecution and judgment in one set of data. Just download and unzip; nothing to install.</p>
+        <div class="role"><a href="https://hssai-verdictstudy.phys.nthu.edu.tw/judgementscrawler" target="_blank" rel="noopener"><span class="zh">JudgementsCrawler 下載與說明</span><span class="en">JudgementsCrawler download &amp; guide</span></a> · <a href="https://hssai-verdictstudy.phys.nthu.edu.tw/prosecutioncrawler" target="_blank" rel="noopener"><span class="zh">ProsecutionCrawler 下載與說明</span><span class="en">ProsecutionCrawler download &amp; guide</span></a> · <a href="https://nthuhssai.site.nthu.edu.tw/p/404-1535-270314.php" target="_blank" rel="noopener"><span class="zh">研究中心介紹</span><span class="en">Center page</span></a></div>
       </div>
       <div class="item">
-        <h3>ProsecutionCrawler</h3>
-        <div class="sub">C# · Windows · macOS</div>
-        <p class="zh">法務部「檢察機關公開書類查詢系統」的文本擷取工具，JudgementsCrawler 的姊妹程式。可批次取得起訴書、聲請簡易判決處刑書、併辦意旨書等檢察書類全文，並找出每份書類對應的法院判決；對應清單可直接匯入 JudgementsCrawler，將偵查、起訴到判決串成可對照的資料。</p>
-        <p class="en">A companion to JudgementsCrawler for the Ministry of Justice's public database of prosecutorial documents. It retrieves the full texts of indictments, applications for summary judgment and other prosecutorial documents in batches, and finds the court judgment that corresponds to each. The resulting list can be imported straight into JudgementsCrawler, linking investigation, prosecution and judgment in one set of data.</p>
-        <div class="role"><a href="https://hssai-verdictstudy.phys.nthu.edu.tw/prosecutioncrawler" target="_blank" rel="noopener"><span class="zh">下載與使用說明</span><span class="en">Download &amp; guide</span></a></div>
+        <h3><span class="zh">裁判書實證研究平台</span><span class="en">Empirical Judgment Research Platform</span></h3>
+        <div class="sub"><span class="zh">清華大學人文社會 AI 應用與發展研究中心；負責量化資訊圖表與文本擷取工具</span><span class="en">NTHU Center for Humanities and Social Sciences AI Applications; responsible for the quantitative charts and text-retrieval tools</span></div>
+        <p class="zh">為法學實證研究建置的資料庫平台。運用 AI 整理司法院十多年來各級法院的終結案件資料並持續更新，提供多維度篩選與統計圖表；也可以檢索裁判書的案件事實與法官見解，由 AI 彙整比對相關案件，協助研究者與實務工作者快速找到所需判決。</p>
+        <p class="en">A database platform for empirical legal research. It uses AI to organize more than a decade of closed-case data from courts at all levels, updated continuously, with multi-dimensional filters and statistical charts. Users can also search the facts and judicial reasoning in judgments, with AI comparing related cases, so that researchers and practitioners can quickly find the judgments they need.</p>
+        <div class="role"><a href="https://hssai-verdictstudy.phys.nthu.edu.tw/" target="_blank" rel="noopener"><span class="zh">前往平台</span><span class="en">Visit the platform</span></a></div>
+      </div>
+      <div class="item">
+        <h3><span class="zh">釋字與憲法法庭資料庫</span><span class="en">Database of Judicial Yuan Interpretations and Constitutional Court Decisions</span></h3>
+        <div class="sub"><span class="zh">2026 · 獨立開發</span><span class="en">2026 · developed independently</span></div>
+        <p class="zh">收錄大法官解釋 813 則，以及憲法法庭判決與意見書全文。可以從憲法條文、關鍵字、大法官三個方向檢索，並對照每位大法官在各爭點上的見解；標註方法與查核結果均公開說明。</p>
+        <p class="en">Brings together all 813 Judicial Yuan Interpretations with the full texts of Constitutional Court judgments and separate opinions. It can be searched by constitutional provision, keyword or Justice, and sets out each Justice's position on every issue side by side. Annotation methods and verification results are published on the site.</p>
+        <div class="role"><a href="https://hssai-concourt.phys.nthu.edu.tw/" target="_blank" rel="noopener"><span class="zh">前往資料庫</span><span class="en">Visit the database</span></a></div>
+      </div>
+      <div class="item">
+        <h3><span class="zh">阿嬤不好騙 <span class="nb">真實判決防詐動畫</span></span><span class="en">Grandma Can't Be Fooled: Anti-Fraud Animations Based on Real Judgments</span></h3>
+        <div class="sub"><span class="zh">YouTube 動畫系列</span><span class="en">YouTube animation series</span></div>
+        <p class="zh">每集一分多鐘的防詐動畫。故事改編自臺灣地方法院的有罪判決，演出詐騙者實際用過的手法，再由早餐店阿嬤教一句好記的口訣，讓長輩也容易看懂。人物與情節均為虛構，配音為 AI 合成語音。</p>
+        <p class="en">Anti-fraud animations of just over a minute each. Every story is adapted from a guilty verdict of a Taiwanese district court and acts out a method fraudsters really used, before a breakfast-shop grandma sums it up in one memorable line that older viewers can easily follow. Characters and plots are fictional, and the voices are AI-generated.</p>
+        <div class="role"><a href="https://www.youtube.com/@ama.antiscam" target="_blank" rel="noopener"><span class="zh">觀看影片</span><span class="en">Watch on YouTube</span></a></div>
       </div>
       <div class="item">
         <h3>LawsCrawler</h3>
@@ -752,7 +765,7 @@ footer .plum{width:14px;height:14px;color:#eda6c8;vertical-align:-1px;margin-rig
 
   <section id="awards" class="sec tint">
     <div class="in">
-      <h2><svg aria-hidden="true"><use href="#plum"/></svg><span><span class="zh">獎項與補助</span><span class="en">Awards &amp; Grants</span></span></h2>
+      <h2><svg aria-hidden="true"><use href="#plum"/></svg><span><span class="zh">曾獲獎項</span><span class="en">Awards</span></span></h2>
       <div class="body">
       <ul class="awards">
         <li><span class="y">2026</span><span><span class="zh">林繼文老師紀念獎學金（中央研究院社會科學計量方法研習營）</span><span class="en">Jih-wen Lin Memorial Scholarship, Institute for Social Science Methodology, Academia Sinica</span></span></li>
