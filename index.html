@@ -51,9 +51,9 @@ html:not([lang="en"]) .en{display:none !important}
 
 *,*::before,*::after{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:64px}
-/* 字級：lead 簡介、h 小標題、body 內文、sub 補充與連結、s 註記 */
-:root{--fs-lead:18px;--fs-h:18px;--fs-body:16px;--fs-sub:15px;--fs-s:14px}
-html[lang="en"]{--fs-lead:19px;--fs-body:17px;--fs-sub:16px;--fs-s:15px}
+/* 字級：h 小標題、body 內文、sub 補充與連結、s 註記 */
+:root{--fs-h:18px;--fs-body:16px;--fs-sub:15px;--fs-s:14px}
+html[lang="en"]{--fs-body:17px;--fs-sub:16px;--fs-s:15px}
 body{margin:0;background:var(--bg);color:var(--ink);font:var(--fs-body)/1.85 var(--sans);overflow-x:clip}
 html[lang="en"] body{line-height:1.65}
 p{margin:0}
@@ -132,11 +132,10 @@ html[lang="en"] h3{line-height:1.35}
 .duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 48px}
 
 /* 簡介 */
-.lead{font-size:var(--fs-lead);line-height:1.85;margin-bottom:32px}
+.lead{margin-bottom:32px}
 .lead p+p{margin-top:.8em}
 #about .duo{margin-top:32px}
 .duo>.wide{grid-column:1/-1}
-html[lang="en"] .lead{line-height:1.6}
 #about h3{color:var(--purple);padding-bottom:8px;margin-bottom:12px;border-bottom:1px solid var(--rule)}
 #about .thesis p{color:var(--ink-2)}
 #about .duo p{color:var(--ink-2)}
