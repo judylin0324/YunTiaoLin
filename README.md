@@ -17,6 +17,7 @@
 ├── avatar.svg          找不到照片時顯示的頭像
 ├── favicon.svg         梅花網站圖示
 ├── publications.bib    全部著作的 BibTeX
+├── sitemap.xml         給搜尋引擎的網站地圖
 ├── 404.html            找不到頁面
 ├── .nojekyll           讓 GitHub Pages 不經過 Jekyll
 └── README.md
@@ -35,6 +36,10 @@
 ### 加上 Email、Google Scholar、ORCID、GitHub、CV
 
 在 `index.html` 最下方找到 `SITE_CONFIG`，填入即可；空白的不會顯示。換信箱時，`id="contact"` 的「聯絡」區也要一起改。
+
+### 搜尋引擎看到的資料
+
+標題、描述與分享預覽在 `index.html` 最上方；`application/ld+json` 是給 Google 看的個人與期刊論文資料。大幅更新內容後，把該段的 `dateModified` 與 `sitemap.xml` 的 `lastmod` 改成當天日期。標題另有一份在 `var titles`，要一起改。
 
 ### 新增近況
 
