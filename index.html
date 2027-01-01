@@ -185,12 +185,14 @@ html[lang="en"] .item p{font-size:16.5px}
 .item .role b{color:var(--ink);font-weight:500}
 .item .role a{white-space:nowrap}
 
-/* 學術交流與研習、獎項 */
+/* 學術交流、獎項 */
 .acts li,.awards li{display:grid;grid-template-columns:84px minmax(0,1fr);gap:0;border-bottom:1px solid var(--rule)}
 .acts li{padding:16px 0}
 .acts li:first-child{padding-top:2px}
 .acts .y,.awards .y{font:600 17px/1.7 var(--latin);color:var(--purple);font-variant-numeric:tabular-nums lining-nums}
 .acts .t{font-weight:500;line-height:1.75}
+.acts .talk{margin-top:6px;font-size:15.5px;line-height:1.75}
+.acts .talk b{margin-right:10px;color:var(--plum);font-size:14.5px}
 .acts .d{margin-top:2px;font-size:15px;line-height:1.75;color:var(--ink-2)}
 html[lang="en"] .acts .d{font-size:16px;line-height:1.55}
 .awards li{padding:11px 0}
@@ -726,12 +728,13 @@ footer .plum{width:14px;height:14px;color:#eda6c8;vertical-align:-1px;margin-rig
 
   <section id="activities" class="sec">
     <div class="in">
-      <h2><svg aria-hidden="true"><use href="#plum"/></svg><span><span class="zh"><span class="nb">學術交流</span><span class="nb">與研習</span></span><span class="en">Conferences, Exchange &amp; Training</span></span></h2>
+      <h2><svg aria-hidden="true"><use href="#plum"/></svg><span><span class="zh">學術交流</span><span class="en">Academic Activities</span></span></h2>
       <div class="body">
       <ul class="acts">
         <li><span class="y">2026</span><div>
           <div class="t"><span class="zh">國立政治大學法學院 專題講座</span><span class="en">Lecture at the College of Law, National Chengchi University</span></div>
-          <div class="d"><span class="zh">臺北，政大法學院明達講堂，2026 年 12 月 1 日。與王道維教授共同主講。</span><span class="en">Taipei, 1 December 2026. Given jointly with Prof. Daw-Wei Wang.</span></div>
+          <div class="d"><span class="zh">臺北，政大法學院明達講堂，2026 年 12 月 1 日。</span><span class="en">Taipei, 1 December 2026.</span></div>
+          <div class="talk"><span class="zh"><b>主講</b>〈透過 AI 看見裁判書的全貌──以「裁判書實證研究平台」與「釋字與憲法法庭資料庫」為例〉，王道維、林雲貂。</span><span class="en"><b>Lecture</b>"Seeing the Full Picture of Court Judgments through AI: The Empirical Judgment Research Platform and the Database of Judicial Yuan Interpretations and Constitutional Court Decisions." Daw-Wei Wang and Yun-Tiao Lin.</span></div>
         </div></li>
         <li><span class="y">2026</span><div>
           <div class="t"><span class="zh">中央研究院 社會科學計量方法研習營（ISSM）</span><span class="en">Institute for Social Science Methodology (ISSM), Academia Sinica</span></div>
@@ -740,16 +743,17 @@ footer .plum{width:14px;height:14px;color:#eda6c8;vertical-align:-1px;margin-rig
         <li><span class="y">2025</span><div>
           <div class="t"><span class="zh">第 29 屆全國科技法律研討會</span><span class="en">29th International Conference on Technology Law</span></div>
           <div class="d"><span class="zh">臺北，張榮發基金會國際會議中心，2025 年 11 月 20–21 日。</span><span class="en">Taipei, 20–21 November 2025.</span></div>
-          <details><summary><span class="zh">說明</span><span class="en">Details</span></summary><div class="d"><span class="zh">於「AI 時代下的刑事偵查與科技監控」場次（主持人：邱忠義法官）與盧映潔教授共同發表毒品案件量刑預測研究，並介紹量刑預測系統。</span><span class="en">Presented research on sentence prediction in drug cases with Prof. Ying-Chieh Lu in the session on Criminal Investigation and Technological Surveillance in the Age of AI, and demonstrated the sentencing prediction system.</span></div></details>
+          <div class="talk"><span class="zh"><b>發表</b>〈AI 於量刑預測之應用與研究──以毒品案件為例〉，林雲貂、盧映潔、王道維。「AI 時代下的刑事偵查與科技監控」場次，主持人：邱忠義法官。</span><span class="en"><b>Paper</b>"Application of Artificial Intelligence in Sentencing Prediction: An Analysis Based on Drug-Related Cases." Yun-Tiao Lin, Ying-Chieh Lu and Daw-Wei Wang. Session on Criminal Investigation and Technological Surveillance in the Age of AI.</span></div>
         </div></li>
         <li><span class="y">2025</span><div>
           <div class="t"><span class="zh">第 25 屆歐洲犯罪學年會（EUROCRIM 2025）</span><span class="en">25th Annual Conference of the European Society of Criminology (EUROCRIM 2025)</span></div>
           <div class="d"><span class="zh">希臘雅典，The American College of Greece，2025 年 9 月 3–6 日。</span><span class="en">The American College of Greece, Athens, 3–6 September 2025.</span></div>
-          <details><summary><span class="zh">說明</span><span class="en">Details</span></summary><div class="d"><span class="zh">大會主題為「Transformations and Challenges of Criminal Justice Systems」，約 2,200 位來自 45 個國家的學者與會。口頭發表博士論文之加重詐欺案件量刑差異研究；國科會補助。</span><span class="en">Conference theme: "Transformations and Challenges of Criminal Justice Systems," with about 2,200 participants from 45 countries. Oral presentation of dissertation research on sentencing disparities in aggravated fraud cases; NSTC travel grant.</span></div></details>
+          <div class="talk"><span class="zh"><b>發表</b>"A Quantitative and Empirical Study of Sentencing Disparities in Aggravated Fraud Cases through Statistical and Machine Learning Approaches"，林雲貂、連孟琦、王道維。國科會補助。</span><span class="en"><b>Paper</b>"A Quantitative and Empirical Study of Sentencing Disparities in Aggravated Fraud Cases through Statistical and Machine Learning Approaches." Yun-Tiao Lin, Meng-Chi Lien and Daw-Wei Wang. NSTC travel grant.</span></div>
         </div></li>
         <li><span class="y">2025</span><div>
           <div class="t"><span class="zh">日本大阪大學外國語學部 學術發表</span><span class="en">Talk at the School of Foreign Studies, Osaka University</span></div>
           <div class="d"><span class="zh">日本大阪，2025 年 7 月 16 日。</span><span class="en">Osaka, Japan, 16 July 2025.</span></div>
+          <div class="talk"><span class="zh"><b>發表</b>"Aggravating vs. Mitigating Provisions: Quantifying Their Impact on Taiwanese Fraud Sentencing"，林雲貂。</span><span class="en"><b>Talk</b>"Aggravating vs. Mitigating Provisions: Quantifying Their Impact on Taiwanese Fraud Sentencing." Yun-Tiao Lin.</span></div>
         </div></li>
         <li><span class="y">2025</span><div>
           <div class="t"><span class="zh">中央研究院社會學研究所 第七屆「春之鬧」研習營：AI 與社會</span><span class="en">7th Spring Workshop ("Chun Zhi Nao"): AI and Society, Institute of Sociology, Academia Sinica</span></div>
@@ -764,7 +768,7 @@ footer .plum{width:14px;height:14px;color:#eda6c8;vertical-align:-1px;margin-rig
         <li><span class="y">2022</span><div>
           <div class="t"><span class="zh">第 22 屆歐洲犯罪學年會（EUROCRIM 2022）</span><span class="en">22nd Annual Conference of the European Society of Criminology (EUROCRIM 2022)</span></div>
           <div class="d"><span class="zh">西班牙馬拉加，2022 年 9 月 21–24 日。</span><span class="en">Málaga, Spain, 21–24 September 2022.</span></div>
-          <details><summary><span class="zh">說明</span><span class="en">Details</span></summary><div class="d"><span class="zh">與連孟琦教授共同發表 "Using AI to conduct sentencing research – an innovative approach to document analysis"；教育部補助出席國際學術會議。</span><span class="en">Presented "Using AI to conduct sentencing research – an innovative approach to document analysis" with Prof. Meng-Chi Lien; Ministry of Education conference travel grant.</span></div></details>
+          <div class="talk"><span class="zh"><b>發表</b>"Using AI to conduct sentencing research – an innovative approach to document analysis"，連孟琦、林雲貂。教育部補助出席國際學術會議。</span><span class="en"><b>Paper</b>"Using AI to conduct sentencing research – an innovative approach to document analysis." Meng-Chi Lien and Yun-Tiao Lin. Ministry of Education conference travel grant.</span></div>
         </div></li>
       </ul>
       </div>
