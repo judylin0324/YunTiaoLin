@@ -198,7 +198,11 @@ html[lang="en"] .acts .d{font-size:16px;line-height:1.55}
 .awards .d{margin-top:2px;font-size:15px;line-height:1.75;color:var(--ink-2)}
 .awards li:first-child{padding-top:2px}
 
-.mail{font-size:18px;overflow-wrap:anywhere}
+.reach{margin:0;font-size:17px;line-height:1.8}
+.reach div{display:grid;grid-template-columns:72px minmax(0,1fr);gap:0 16px}
+.reach div+div{margin-top:10px}
+.reach dt{font-weight:700;color:var(--purple)}
+.reach dd{margin:0;overflow-wrap:anywhere}
 footer{background:var(--deep);color:#f2d6f0;font-size:14.5px;line-height:1.8}
 footer .in{padding-top:32px;padding-bottom:36px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 32px}
 footer .plum{width:14px;height:14px;color:#eda6c8;vertical-align:-1px;margin-right:6px}
@@ -240,6 +244,8 @@ footer .plum{width:14px;height:14px;color:#eda6c8;vertical-align:-1px;margin-rig
   .branch{height:210px;width:261px;right:-66px;top:-14px}
   .duo{grid-template-columns:minmax(0,1fr);gap:32px}
   .lead{font-size:18px}
+  .reach{font-size:16px}
+  html:not([lang="en"]) .reach div{grid-template-columns:36px minmax(0,1fr)}
   .key ul{grid-template-columns:minmax(0,1fr);padding-top:8px;padding-bottom:8px}
   .key li+li{border-top:1px solid var(--rule)}
   .key a{display:grid;grid-template-columns:76px minmax(0,1fr);gap:0 12px;padding:14px 0}
@@ -786,9 +792,12 @@ footer .plum{width:14px;height:14px;color:#eda6c8;vertical-align:-1px;margin-rig
 
   <section id="contact" class="sec">
     <div class="in">
-      <h2><svg aria-hidden="true"><use href="#plum"/></svg><span><span class="zh">聯絡</span><span class="en">Contact</span></span></h2>
+      <h2><svg aria-hidden="true"><use href="#plum"/></svg><span><span class="zh">與我聯絡</span><span class="en">Contact</span></span></h2>
       <div class="body">
-        <p class="mail"><span class="zh">信箱：</span><span class="en">Email: </span><a href="mailto:yt.lin@mx.nthu.edu.tw">yt.lin@mx.nthu.edu.tw</a></p>
+        <dl class="reach">
+          <div><dt><span class="zh">信箱</span><span class="en">Email</span></dt><dd><a href="mailto:yt.lin@mx.nthu.edu.tw">yt.lin@mx.nthu.edu.tw</a></dd></div>
+          <div><dt><span class="zh">地址</span><span class="en">Address</span></dt><dd><span class="zh"><span class="nb">300044 新竹市東區光復路二段 101 號</span><br><span class="nb">國立清華大學</span> <span class="nb">跨院國際博士班學位學程</span></span><span class="en">International Intercollegiate Ph.D. Program, National Tsing Hua University<br>No. 101, Sec. 2, Kuang-Fu Rd., Hsinchu 300044, Taiwan</span></dd></div>
+        </dl>
       </div>
     </div>
   </section>
@@ -796,7 +805,7 @@ footer .plum{width:14px;height:14px;color:#eda6c8;vertical-align:-1px;margin-rig
 
 <footer>
   <div class="in">
-      <div><svg class="plum" aria-hidden="true"><use href="#plum"/></svg><span class="zh">國立清華大學 跨院國際博士班學位學程｜300044 新竹市東區光復路二段 101 號</span><span class="en">iPhD Program, National Tsing Hua University · No. 101, Sec. 2, Kuang-Fu Rd., Hsinchu 300044, Taiwan</span></div>
+      <div><svg class="plum" aria-hidden="true"><use href="#plum"/></svg><span class="zh">© 2027 林雲貂 Yun-Tiao Lin　版權所有</span><span class="en">© 2027 Yun-Tiao Lin. All rights reserved.</span></div>
       <div><span class="zh">最後更新：2027 年 1 月</span><span class="en">Last updated: January 2027</span></div>
   </div>
 </footer>
