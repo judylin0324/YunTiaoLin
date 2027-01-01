@@ -198,6 +198,7 @@ html[lang="en"] .acts .d{font-size:16px;line-height:1.55}
 .awards .d{margin-top:2px;font-size:15px;line-height:1.75;color:var(--ink-2)}
 .awards li:first-child{padding-top:2px}
 
+.mail{font-size:18px;overflow-wrap:anywhere}
 footer{background:var(--deep);color:#f2d6f0;font-size:14.5px;line-height:1.8}
 footer .in{padding-top:32px;padding-bottom:36px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 32px}
 footer .plum{width:14px;height:14px;color:#eda6c8;vertical-align:-1px;margin-right:6px}
@@ -294,6 +295,7 @@ footer .plum{width:14px;height:14px;color:#eda6c8;vertical-align:-1px;margin-rig
         <li><a href="#software"><span class="zh">工具</span><span class="en">Tools</span></a></li>
         <li><a href="#activities"><span class="zh">交流</span><span class="en">Activities</span></a></li>
         <li><a href="#awards"><span class="zh">獎項</span><span class="en">Awards</span></a></li>
+        <li><a href="#contact"><span class="zh">聯絡</span><span class="en">Contact</span></a></li>
       </ul>
     </nav>
     <div class="lang" role="group" aria-label="Language">
@@ -363,7 +365,7 @@ footer .plum{width:14px;height:14px;color:#eda6c8;vertical-align:-1px;margin-rig
         <li><span class="zh">跨領域溝通</span><span class="en">Interdisciplinary communication</span></li>
         <li><span class="zh">專案管理</span><span class="en">Project management</span></li>
       </ul>
-      <ul class="contact" id="contact">
+      <ul class="contact" id="links">
         <li><a href="http://www.phys.nthu.edu.tw/~aicmt/members.html" target="_blank" rel="noopener"><span class="zh">AIFR 研究團隊</span><span class="en">AIFR Group</span></a></li>
       </ul>
     </div>
@@ -781,6 +783,15 @@ footer .plum{width:14px;height:14px;color:#eda6c8;vertical-align:-1px;margin-rig
       </div>
     </div>
   </section>
+
+  <section id="contact" class="sec">
+    <div class="in">
+      <h2><svg aria-hidden="true"><use href="#plum"/></svg><span><span class="zh">聯絡</span><span class="en">Contact</span></span></h2>
+      <div class="body">
+        <p class="mail"><span class="zh">信箱：</span><span class="en">Email: </span><a href="mailto:yt.lin@mx.nthu.edu.tw">yt.lin@mx.nthu.edu.tw</a></p>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer>
@@ -795,7 +806,7 @@ footer .plum{width:14px;height:14px;color:#eda6c8;vertical-align:-1px;margin-rig
 <script>
 /* 在這裡填入個人連結，留空的項目不會顯示。 */
 const SITE_CONFIG = {
-  email: "",          // 例 "name@example.com"
+  email: "yt.lin@mx.nthu.edu.tw",
   googleScholar: "",  // 例 "https://scholar.google.com/citations?user=XXXX"
   orcid: "",          // 例 "https://orcid.org/0000-0000-0000-0000"
   github: "",         // 例 "https://github.com/your-username"
@@ -821,7 +832,7 @@ const SITE_CONFIG = {
   langBtns.forEach(function (b) { b.addEventListener("click", function () { setLang(b.dataset.lang); }); });
 
   /* 個人連結 */
-  var list = document.getElementById("contact");
+  var list = document.getElementById("links");
   [["email", "Email", function (v) { return "mailto:" + v; }],
    ["googleScholar", "Google Scholar"], ["orcid", "ORCID"], ["github", "GitHub"], ["cv", "CV"]]
   .forEach(function (d) {
@@ -870,19 +881,27 @@ const SITE_CONFIG = {
 
   /* 頂端導覽標示目前段落 */
   var links = Array.prototype.slice.call(document.querySelectorAll(".nav a"));
+  var cur = "top";
+  function mark(id) {
+    links.forEach(function (a) {
+      var on = a.getAttribute("href") === "#" + id;
+      a.classList.toggle("on", on);
+      if (on) { var n = a.closest(".nav"); n.scrollLeft = a.offsetLeft - n.offsetLeft - (n.clientWidth - a.offsetWidth) / 2; }
+    });
+  }
+  function atEnd() { return window.innerHeight + window.scrollY >= root.scrollHeight - 4; }
   if ("IntersectionObserver" in window) {
     var io = new IntersectionObserver(function (es) {
-      es.forEach(function (e) {
-        if (!e.isIntersecting) return;
-        links.forEach(function (a) {
-          var on = a.getAttribute("href") === "#" + e.target.id;
-          a.classList.toggle("on", on);
-          if (on) { var n = a.closest(".nav"); n.scrollLeft = a.offsetLeft - n.offsetLeft - (n.clientWidth - a.offsetWidth) / 2; }
-        });
-      });
+      es.forEach(function (e) { if (e.isIntersecting) cur = e.target.id; });
+      mark(atEnd() ? "contact" : cur);
     }, { rootMargin: "-30% 0px -60% 0px" });
     links.forEach(function (a) { var s = document.querySelector(a.getAttribute("href")); if (s) io.observe(s); });
     io.observe(document.getElementById("top"));
+    var end = false;
+    window.addEventListener("scroll", function () {
+      var now = atEnd();
+      if (now !== end) { end = now; mark(now ? "contact" : cur); }
+    }, { passive: true });
   }
 })();
 </script>

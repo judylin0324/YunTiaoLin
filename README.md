@@ -34,7 +34,7 @@
 
 ### 加上 Email、Google Scholar、ORCID、GitHub、CV
 
-在 `index.html` 最下方找到 `SITE_CONFIG`，填入即可；空白的不會顯示。
+在 `index.html` 最下方找到 `SITE_CONFIG`，填入即可；空白的不會顯示。換信箱時，`id="contact"` 的「聯絡」區也要一起改。
 
 ### 新增近況
 
