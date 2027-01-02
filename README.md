@@ -39,7 +39,7 @@
 
 ### 搜尋引擎看到的資料
 
-標題、描述與分享預覽在 `index.html` 最上方；`application/ld+json` 是給 Google 看的個人與期刊論文資料。大幅更新內容後，把該段的 `dateModified` 與 `sitemap.xml` 的 `lastmod` 改成當天日期。標題另有一份在 `var titles`，要一起改。
+標題、描述與分享預覽在 `index.html` 最上方；`application/ld+json` 是給 Google 看的個人與期刊論文資料。大幅更新內容後，把該段的 `dateModified` 與 `sitemap.xml` 的 `lastmod` 改成當天日期。`dateModified` 必須寫完整的日期、時間與時區（例如 `2027-01-02T09:00:00+08:00`），只寫日期會被 Google 判為無效；`lastmod` 只寫日期即可。標題另有一份在 `var titles`，要一起改。
 
 ### 新增近況
 
